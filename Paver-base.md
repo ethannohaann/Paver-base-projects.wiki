@@ -1,0 +1,7 @@
+An attractive addition to any outside residential project is a paver base. Paver foundations are straightforward, effective, and easy to install with the right materials, so you can start using the space right away. A p[paver base](https://modutile.com/product/gravel-pavers-outdoor-basketball-court-base-24x24/) is made up of three levels: subgrade, subbase, and base. These layers are composed of various materials with different support functions. Beneath the installation site, the subgrade is the lowest level and is made up of compacted earth. A subbase is the intermediary layer of support that sits on top of the subgrade soil. The finest pavers are laid out on a foundation. Select the materials that will serve as the base anchors for your pavers.
+
+A mixture of rocks forms the paver base and cleared stone foundation. The floor creates a solid foundation. The material becomes clogged during crushing. The dimensions range from 3/4 inch to neat. Crushed limestone is the most commonly used stone in this application. Each district may have a different tone and content. 
+
+For any clearing endeavor, setting up a suitable establishment is essential. Avoid putting plastic in any clearing applications, don't cut corners, and never preserve the layer of sheet material. Always use the appropriate sheet material; you must measure the required substrate exactly.
+
+![Paver base](https://github.com/user-attachments/assets/4b38ae41-7880-42f1-878b-adeeadd06fa5)
